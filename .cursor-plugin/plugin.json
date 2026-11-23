@@ -1,0 +1,15 @@
+{
+  "name": "atomicviz-diagrams",
+  "displayName": "AtomicViz Diagrams",
+  "version": "1.2.0",
+  "description": "Interactive diagrams you can explore. Collapse, regroup and focus on specific components. Designed for large nested structures such as architecture, dependencies, data models, and knowledge maps.",
+  "author": {
+    "name": "Brian DiLoreto",
+    "email": "atomicviz11@gmail.com"
+  },
+  "homepage": "https://atomicviz.com/product-mcp-overview",
+  "repository": "https://github.com/briandiloreto/AtomicVizCursor",
+  "license": "MIT",
+  "keywords": ["diagram", "architecture", "dependencies", "data model", "org chart", "knowledge map", "visualization", "mcp"],
+  "logo": "assets/logo.png"
+}
