@@ -1,7 +1,7 @@
 {
   "name": "atomicviz-diagrams",
   "displayName": "AtomicViz Diagrams",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Interactive diagrams you can explore. Collapse, regroup and focus on specific components. Designed for large nested structures such as architecture, dependencies, data models, and knowledge maps.",
   "author": {
     "name": "Brian DiLoreto",

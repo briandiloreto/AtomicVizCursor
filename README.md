@@ -9,9 +9,10 @@ descriptions, and export to SVG, PNG, Mermaid, PlantUML or Graphviz DOT.
 This plugin connects Cursor to the hosted AtomicViz Diagrams MCP server at `https://atomicviz.com/mcp`.
 It needs no sign-in and no API key.
 
-## Tool
+## Tools
 
 - `create_diagram` — draws a diagram from nodes, edges and optional groups.
+- `open_diagram_file` — opens a shared AtomicViz diagram file (.atm), with the changes saved in it.
 
 ## Example prompts
 
